@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111211">
+  <meta name="description" content="MONOLITH CONSTRUCTION — комплексный ремонт и отделка квартир, домов и коммерческих пространств.">
+  <meta property="og:title" content="MONOLITH CONSTRUCTION — от основы до совершенства">
+  <meta property="og:description" content="Комплексный ремонт и отделка помещений под ключ.">
+  <meta property="og:type" content="website">
+  <title>MONOLITH CONSTRUCTION — от основы до совершенства</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js"}}
+  </script>
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="MONOLITH — на главную">
+      <span class="brand-mark">M<span></span></span>
+      <span class="brand-name">MONOLITH<small>CONSTRUCTION</small></span>
+    </a>
+    <nav class="nav" aria-label="Главная навигация">
+      <a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#process">Этапы</a><a href="#calculator">Стоимость</a>
+    </nav>
+    <a class="header-contact" href="#contact">Обсудить проект <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> РЕМОНТ И ОТДЕЛКА ПОД КЛЮЧ</p>
+        <h1>ОТ ОСНОВЫ<br>ДО <em>СОВЕРШЕНСТВА.</em></h1>
+        <div class="hero-bottom">
+          <p>Превращаем бетонные стены<br>в пространства, в которых хочется жить.</p>
+          <a class="round-link" href="#wall" aria-label="Прокрутить к этапам"><span>↓</span></a>
+          <div class="hero-index"><b>01</b><span>/</span> 05</div>
+        </div>
+      </div>
+      <div class="hero-side">МОСКВА · РЕМОНТ · АРХИТЕКТУРА</div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="section-kicker">01 / ФИЛОСОФИЯ</div>
+      <div class="intro-copy">
+        <h2>СИЛА — <span>В ОСНОВЕ.</span><br>ХАРАКТЕР — В ДЕТАЛЯХ.</h2>
+        <div class="intro-meta"><p>Каждый проект начинается с точной основы: грамотной подготовки, инженерии и внимания к деталям. Мы объединяем технологичность и эстетику, чтобы результат радовал долгие годы.</p><span>01 — 2026</span></div>
+      </div>
+    </section>
+
+    <section class="wall-section" id="wall">
+      <div class="wall-sticky">
+        <div class="wall-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> 02 / ИЗ ЧЕГО СОЗДАЁТСЯ РЕЗУЛЬТАТ</p>
+          <h2>КАЖДЫЙ СЛОЙ<br>ИМЕЕТ <em>ЗНАЧЕНИЕ.</em></h2>
+          <p class="wall-description">Прокрутите страницу — бетонная оболочка откроет этапы, из которых складывается качественный ремонт.</p>
+          <div class="wall-progress"><span></span></div>
+          <small class="wall-hint">ПРОКРУТИТЕ, ЧТОБЫ РАСКРЫТЬ КОНСТРУКЦИЮ <b>↓</b></small>
+        </div>
+        <div class="wall-visual">
+          <canvas id="wall-canvas" aria-label="Интерактивная 3D-сцена бетонной стены"></canvas>
+          <div class="wall-label wall-label-top">MONOLITH / STRUCTURE STUDY</div>
+          <div class="wall-stage" id="wall-stage"><span>01</span><strong>ПОДГОТОВКА</strong><small>ТОЧКА ОТСЧЁТА</small></div>
+          <div class="wall-caption">MATERIAL / CONCRETE 04</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section-pad" id="services">
+      <div class="section-heading">
+        <div><p class="section-kicker">03 / ЧТО МЫ ДЕЛАЕМ</p><h2>ПОЛНЫЙ ЦИКЛ.<br><em>ЕДИНЫЙ СТАНДАРТ.</em></h2></div>
+        <p class="heading-note">От подготовки основания до последнего штриха. Все работы — в одной системе контроля качества.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card service-large"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" alt="Современная гостиная после ремонта" loading="lazy"><div class="service-overlay"><span>01 / ПОД КЛЮЧ</span><h3>Комплексный<br>ремонт</h3><a href="#calculator">Узнать стоимость ↗</a></div></article>
+        <article class="service-card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Современный интерьер с отделкой" loading="lazy"><div class="service-overlay"><span>02 / ИНТЕРЬЕР</span><h3>Чистовая<br>отделка</h3><a href="#calculator">Узнать стоимость ↗</a></div></article>
+        <article class="service-card"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85" alt="Минималистичная кухня" loading="lazy"><div class="service-overlay"><span>03 / ОСНОВА</span><h3>Черновые<br>работы</h3><a href="#calculator">Узнать стоимость ↗</a></div></article>
+        <article class="service-card"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Современная ванная комната" loading="lazy"><div class="service-overlay"><span>04 / ИНЖЕНЕРИЯ</span><h3>Сантехника<br>и электрика</h3><a href="#calculator">Узнать стоимость ↗</a></div></article>
+      </div>
+      <div class="service-foot"><span>А ТАКЖЕ: ШТУКАТУРКА · ПЛИТКА · СТЯЖКА · ПОКРАСКА · НАПОЛЬНЫЕ ПОКРЫТИЯ</span><span>04 НАПРАВЛЕНИЯ</span></div>
+    </section>
+
+    <section class="projects section-pad" id="projects">
+      <div class="section-heading">
+        <div><p class="section-kicker">04 / ИЗБРАННЫЕ ПРОСТРАНСТВА</p><h2>ФОРМА СЛЕДУЕТ<br><em>ЗА ОЩУЩЕНИЕМ.</em></h2></div>
+        <p class="heading-note">Примеры визуального направления и возможного результата. Демонстрационные изображения.</p>
+      </div>
+      <div class="project-feature">
+        <button class="project-image" data-gallery="0" aria-label="Открыть проект «Тихая геометрия»"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=90" alt="Светлая современная гостиная" loading="lazy"><span class="image-open">ОТКРЫТЬ ПРОЕКТ ↗</span></button>
+        <div class="project-info"><span>01 / МОСКВА · ДЕМО-ПРОЕКТ</span><h3>Тихая<br><em>геометрия.</em></h3><p>Современная квартира с акцентом на натуральные фактуры, свет и чистые линии.</p><div class="project-specs"><div><small>ПЛОЩАДЬ</small><b>86 м²</b></div><div><small>ФОРМАТ</small><b>Под ключ</b></div><div><small>СРОК</small><b>Демо</b></div></div></div>
+      </div>
+      <div class="project-strip">
+        <button class="mini-project" data-gallery="1"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Минималистичная гостиная" loading="lazy"><span>02 / МЯГКИЙ МИНИМАЛИЗМ ↗</span></button>
+        <button class="mini-project" data-gallery="2"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Современная кухня" loading="lazy"><span>03 / ЧИСТАЯ ФУНКЦИЯ ↗</span></button>
+        <button class="mini-project" data-gallery="3"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Современная ванная" loading="lazy"><span>04 / ТАКТИЛЬНЫЙ БАЛАНС ↗</span></button>
+      </div>
+      <p class="demo-note">Изображения и характеристики проектов приведены для демонстрации дизайна сайта и не являются подтверждением выполненных компанией работ.</p>
+    </section>
+
+    <section class="process section-pad" id="process">
+      <div class="section-heading"><div><p class="section-kicker">05 / ПОНЯТНЫЙ ПРОЦЕСС</p><h2>ОТ ПЕРВОГО<br>ЗАМЕРА ДО <em>КЛЮЧЕЙ.</em></h2></div><p class="heading-note">Понятная последовательность, согласованные решения и контроль на каждом этапе.</p></div>
+      <div class="process-list">
+        <div class="process-row"><span>01</span><h3>Знакомство и задача</h3><p>Обсуждаем пожелания, объект и желаемый результат.</p><b>↗</b></div>
+        <div class="process-row"><span>02</span><h3>Замеры и осмотр</h3><p>Изучаем помещение, фиксируем исходные условия.</p><b>↗</b></div>
+        <div class="process-row"><span>03</span><h3>Смета и план</h3><p>Согласовываем состав работ, материалы и бюджет.</p><b>↗</b></div>
+        <div class="process-row"><span>04</span><h3>Договор и график</h3><p>Фиксируем договорённости и порядок взаимодействия.</p><b>↗</b></div>
+        <div class="process-row"><span>05</span><h3>Выполнение работ</h3><p>Выполняем этапы и информируем о ходе проекта.</p><b>↗</b></div>
+        <div class="process-row"><span>06</span><h3>Контроль и сдача</h3><p>Проверяем результат и передаём готовый объект.</p><b>↗</b></div>
+      </div>
+    </section>
+
+    <section class="calculator section-pad" id="calculator">
+      <div class="calculator-copy"><p class="section-kicker">06 / ПРЕДВАРИТЕЛЬНЫЙ РАСЧЁТ</p><h2>ПРОЕКТ<br>НАЧИНАЕТСЯ<br><em>С ЦИФР.</em></h2><p>Укажите основные параметры — калькулятор покажет ориентир по стоимости работ. Финальная смета составляется после осмотра объекта.</p><div class="calc-foot">ESTIMATE TOOL / 2026</div></div>
+      <div class="calc-panel">
+        <div class="calc-field"><label for="space-type">ТИП ПОМЕЩЕНИЯ</label><select id="space-type"><option value="1">Квартира</option><option value="1.12">Частный дом</option><option value="1.08">Коммерческое помещение</option></select></div>
+        <div class="calc-field"><label for="area">ПЛОЩАДЬ, М²</label><div class="area-control"><input id="area" type="number" min="10" max="1000" value="65"><span>м²</span></div></div>
+        <div class="calc-field"><label for="repair-type">ТИП РЕМОНТА</label><select id="repair-type"><option value="8500">Комплексный ремонт</option><option value="4200">Черновая отделка</option><option value="6200">Чистовая отделка</option><option value="11500">Дизайнерский ремонт</option></select></div>
+        <div class="calc-field"><label>ДОПОЛНИТЕЛЬНЫЕ РАБОТЫ</label><label class="check-line"><input type="checkbox" class="extra" value="1200"> Электромонтаж</label><label class="check-line"><input type="checkbox" class="extra" value="900"> Сантехнические работы</label><label class="check-line"><input type="checkbox" class="extra" value="700"> Укладка плитки</label></div>
+        <div class="calc-total"><div><small>ПРЕДВАРИТЕЛЬНАЯ ОЦЕНКА</small><strong id="total">552 500 ₽</strong></div><span>≈</span></div>
+        <p class="calc-disclaimer">Демонстрационные тарифы. Не являются публичной офертой. Точная стоимость определяется после осмотра объекта и составления сметы.</p>
+        <a class="button button-light" href="#contact">Обсудить мой проект <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="principles section-pad">
+      <div class="section-heading"><div><p class="section-kicker">07 / ПРИНЦИПЫ РАБОТЫ</p><h2>КАЧЕСТВО — ЭТО<br><em>СИСТЕМА.</em></h2></div><p class="heading-note">Не громкие обещания, а прозрачный процесс и внимание к тому, что останется за красивой картинкой.</p></div>
+      <div class="principle-grid">
+        <article><span>01</span><h3>Прозрачная смета</h3><p>Состав работ и расчёт согласуются до начала выполнения.</p></article>
+        <article><span>02</span><h3>Контроль этапов</h3><p>Промежуточные результаты проверяются до перехода дальше.</p></article>
+        <article><span>03</span><h3>Материалы по задаче</h3><p>Подбираем решения с учётом условий и бюджета объекта.</p></article>
+        <article><span>04</span><h3>Договорённости</h3><p>Фиксируем объём работ, сроки и условия в документах.</p></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-image"></div><div class="contact-shade"></div>
+      <div class="contact-content section-pad">
+        <p class="eyebrow"><span class="eyebrow-line"></span> 08 / СЛЕДУЮЩИЙ ШАГ</p>
+        <h2>ВАШЕ ПРОСТРАНСТВО.<br><em>НАШЕ МАСТЕРСТВО.</em></h2>
+        <div class="contact-bottom"><p>Расскажите о своей задаче.<br>Обсудим возможное решение.</p><form id="lead-form" class="lead-form">
+          <label>ВАШЕ ИМЯ<input name="name" required minlength="2" placeholder="Как к вам обращаться"></label>
+          <label>ТЕЛЕФОН<input name="phone" required inputmode="tel" placeholder="+7 (___) ___-__-__"></label>
+          <label>КОММЕНТАРИЙ<textarea name="comment" rows="2" placeholder="Площадь, тип помещения, пожелания"></textarea></label>
+          <label class="consent"><input type="checkbox" required> Я согласен(на) на обработку персональных данных в соответствии с <a href="privacy.html" target="_blank">политикой</a>.</label>
+          <button class="button button-light" type="submit">Отправить заявку <span>↗</span></button>
+          <p class="form-message" id="form-message" aria-live="polite"></p>
+          <small class="form-demo">Демонстрационный сайт: данные формы никуда не отправляются.</small>
+        </form></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#top"><span class="brand-mark">M<span></span></span><span class="brand-name">MONOLITH<small>CONSTRUCTION</small></span></a>
+    <p>ПРОСТРАНСТВО, СОЗДАННОЕ С УМОМ.</p>
+    <div><a href="privacy.html">Политика конфиденциальности</a><span>© 2026 MONOLITH — ДЕМО-ПРОЕКТ</span></div>
+  </footer>
+
+  <div class="cookie-banner" id="cookie-banner" hidden>
+    <div><b>НАСТРОЙКИ COOKIE</b><p>Сайт использует необходимые cookie для работы интерфейса. Аналитические cookie в этой демонстрации не подключены.</p></div>
+    <div class="cookie-actions"><button id="cookie-settings">Настройки</button><button id="cookie-accept">Понятно</button></div>
+  </div>
+  <dialog id="cookie-dialog" class="cookie-dialog"><form method="dialog"><button class="dialog-close" aria-label="Закрыть">×</button><p class="section-kicker">ПРИВАТНОСТЬ</p><h3>Настройки cookie</h3><p>Необходимые cookie обеспечивают базовую работу сайта. Необязательная аналитика не включена.</p><label class="check-line"><input type="checkbox" checked disabled> Необходимые — всегда активны</label><label class="check-line"><input type="checkbox" id="analytics-cookie"> Аналитические — выключены по умолчанию</label><button class="button button-light" id="cookie-save">Сохранить настройки</button></form></dialog>
+
+  <dialog id="gallery-dialog" class="gallery-dialog"><button class="dialog-close" id="gallery-close" aria-label="Закрыть">×</button><img id="gallery-image" src="" alt="Просмотр проекта"><div id="gallery-caption"></div></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
